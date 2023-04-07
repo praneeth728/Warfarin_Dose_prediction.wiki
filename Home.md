@@ -53,3 +53,12 @@ In this project we will only include the following features variables in data an
 
 
 Make sure the column 'Therapeutic Dose of Warfarin' should not be used as features when training machine learning algorithms.
+
+***D. Regression or Classification***
+
+The dataset supports the following machine learning problems
+
+- ***(1) Regression:*** The raw output variable ('Therapeutic Dose of Warfarin') is numeric variable. If you directly use the variable as the output of your machine learning algorithms, you can train regression models on features for warfarin dose prediction.
+
+- ***(2) Classification:*** as proposed in this [paperLinks to an external site.](https://www.hindawi.com/journals/cmmm/2015/560108/), the raw output variable ('Therapeutic Dose of Warfarin') can also be converted into binary classes. The first class contains patients who require doses of >30 mg/wk (high required dose (HRD)) and the second class contains the patients who need doses of ≤30 mg/wk (low required dose (LRD)).D. Regression or Classification
+
