@@ -6,9 +6,9 @@ Warfarin is an affordable and effective blood thinner that has been used widely 
 
 During the first few weeks of treatment, it's common for patients to receive too much warfarin. If the dosage isn't correct, it can either fail to prevent blood clots or cause a higher risk of bleeding. As a result, doctors typically use a trial-and-error approach to find the best dosage for each patient. This process requires regular check-ups and adjustments, which can lead to increased use of healthcare services. [1]. 
 
-Researchers have already identified the relationship between the warfarin dose requirements and certain critical factors in many warfarin research. 
+In numerous studies on warfarin, researchers have previously established a correlation between the necessary warfarin dose and a few crucial variables.
 
-In this project, we will study the warfarin dose-response relationship using machine learning techniques to determine the therapeutic warfarin dose during the initiation period. 
+In order to identify the therapeutic warfarin dose during the initiation period, we will investigate the warfarin dose-response relationship using machine learning approaches. 
 
 [1] International Warfarin Pharmacogenetics Consortium. "Estimation of the warfarin dose with clinical and pharmacogenetic data." New England Journal of Medicine 360.8 (2009): 753-764.
 
