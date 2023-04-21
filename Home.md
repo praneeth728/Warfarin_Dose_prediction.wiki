@@ -2,7 +2,9 @@
 
 ***A. Problem Introduction:***
 
-Warfarin is a low-cost and effective anticoagulant prescribed widely for decades in clinical use. Warfarin can prevent and treat thromboembolism in patients with many medical conditions (i.e., cardiac valve replacement, atrial fibrillation, and joint replacement surgeries). However, determining the optimal dosage of warfarin therapy is challenging for clinicians due to its narrow therapeutic index and high inter- and intra-individual variability among patients in dose requirements. Patients starting warfarin therapy are most likely to overdose during the initial weeks of therapy. Studies have shown that improper determination of the therapeutic dose will render patients susceptible to thromboembolism or increase the risk of bleeding. Therefore, in traditional therapy, clinicians still use trial-and-error dosing procedures to determine the therapeutic dose for patients receiving warfarin and require frequent follow-up visits to adjust the dose, unexpectedly increasing the utilization of health care services [1]. 
+Warfarin is an affordable and effective blood thinner that has been used widely for many years in medical treatments. It helps prevent and treat blood clots in patients with various health issues, such as heart valve replacements, irregular heartbeats, and joint replacement surgeries. However, finding the right dosage for each patient can be difficult, as there is a small margin for error and people's needs can vary greatly.
+
+During the first few weeks of treatment, it's common for patients to receive too much warfarin. If the dosage isn't correct, it can either fail to prevent blood clots or cause a higher risk of bleeding. As a result, doctors typically use a trial-and-error approach to find the best dosage for each patient. This process requires regular check-ups and adjustments, which can lead to increased use of healthcare services. [1]. 
 
 Researchers have already identified the relationship between the warfarin dose requirements and certain critical factors in many warfarin research. 
 
